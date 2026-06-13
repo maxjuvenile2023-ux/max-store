@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# 将不存在的站内路径交给静态入口处理，真实文件仍会优先返回。
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

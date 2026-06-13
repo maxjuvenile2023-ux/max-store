@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUXE SILK — Refined silk and acetate womenswear for the modern woman.">
+  <title>LUXE SILK | Timeless Luxury Womenswear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#161616",
+            mist: "#F5F5F3"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+  <body class="bg-white font-sans font-light text-ink antialiased">
+  <header id="site-header" class="fixed inset-x-0 top-0 z-40 transition-all duration-500">
+    <nav class="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-6 lg:px-16" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+      <a href="#home" class="relative z-50 text-lg font-light tracking-[0.34em] text-white transition-colors" data-header-text>
+        LUXE SILK
+      </a>
+
+      <div class="hidden items-center gap-12 md:flex">
+        <a href="#home" class="nav-link text-[11px] font-light uppercase tracking-[0.22em] text-white" data-header-text data-i18n="navHome">Home</a>
+        <a href="#collection" class="nav-link text-[11px] font-light uppercase tracking-[0.22em] text-white" data-header-text data-i18n="navCollection">Collection</a>
+        <a href="#about" class="nav-link text-[11px] font-light uppercase tracking-[0.22em] text-white" data-header-text data-i18n="navAbout">About</a>
+        <a href="#contact" class="nav-link text-[11px] font-light uppercase tracking-[0.22em] text-white" data-header-text data-i18n="navContact">Contact</a>
+      </div>
+
+      <div class="relative z-50 flex items-center gap-5">
+        <button class="language-toggle hidden text-xs uppercase tracking-[0.16em] text-white transition-colors md:block" data-header-text aria-label="Switch to Chinese">
+          中文
+        </button>
+        <button class="relative hidden text-white transition-colors md:block" data-open-cart data-header-text aria-label="Open shopping bag" data-i18n-aria="openBag">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 8h12l1 13H5L6 8Z"></path>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+          </svg>
+          <span class="cart-count absolute -right-2.5 -top-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-white px-1 text-[9px] font-normal text-black">0</span>
+        </button>
+        <button id="menu-toggle" class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 text-white md:hidden" data-header-text aria-label="Open navigation" data-i18n-aria="openNavigation" aria-expanded="false">
+          <span class="block h-px w-5 bg-current transition"></span>
+          <span class="block h-px w-5 bg-current transition"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 flex flex-col items-center justify-center gap-8 bg-ink text-white md:hidden" aria-hidden="true">
+      <a href="#home" class="mobile-link text-2xl font-light tracking-[0.15em]" data-i18n="navHome">Home</a>
+      <a href="#collection" class="mobile-link text-2xl font-light tracking-[0.15em]" data-i18n="navCollection">Collection</a>
+      <a href="#about" class="mobile-link text-2xl font-light tracking-[0.15em]" data-i18n="navAbout">About</a>
+      <a href="#contact" class="mobile-link text-2xl font-light tracking-[0.15em]" data-i18n="navContact">Contact</a>
+      <button class="language-toggle mt-4 text-xs font-light uppercase tracking-[0.2em] text-white/50" aria-label="Switch to Chinese">中文 / USD</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero relative flex min-h-screen items-end overflow-hidden bg-ink">
+      <div class="hero-overlay absolute inset-0"></div>
+      <div class="relative z-10 mx-auto w-full max-w-[1440px] px-6 pb-24 text-white sm:pb-32 lg:px-16 lg:pb-36">
+        <p class="mb-7 text-[11px] font-light uppercase tracking-[0.38em] text-white/65" data-i18n="heroEyebrow">The Art of Modern Dressing</p>
+        <h1 class="max-w-4xl text-4xl font-extralight leading-[1.16] tracking-[-0.035em] sm:text-6xl lg:text-7xl">
+          LUXE SILK<br>
+          <span class="text-white/90" data-i18n="heroTitle">Elevate Your Everyday</span>
+        </h1>
+        <a href="#collection" class="mt-12 inline-flex items-center gap-8 border border-white bg-white px-8 py-4 text-[11px] font-normal uppercase tracking-[0.24em] text-black transition hover:bg-transparent hover:text-white">
+          <span data-i18n="shopCollection">Shop The Collection</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <a href="#collection" class="absolute bottom-10 right-6 z-10 hidden items-center gap-4 text-[10px] font-light uppercase tracking-[0.28em] text-white/60 lg:flex lg:right-16">
+        <span data-i18n="scrollDiscover">Scroll to discover</span>
+        <span class="h-px w-12 bg-white/50"></span>
+      </a>
+    </section>
+
+    <section id="collection" class="px-6 py-32 sm:py-40 lg:px-16 lg:py-48">
+      <div class="mx-auto max-w-[1440px]">
+        <div class="mb-16 flex flex-col justify-between gap-8 md:mb-20 md:flex-row md:items-end">
+          <div>
+            <p class="mb-6 text-[10px] font-light uppercase tracking-[0.34em] text-black/45" data-i18n="season">Spring / Summer 2026</p>
+            <h2 class="text-3xl font-extralight tracking-[-0.03em] sm:text-5xl" data-i18n="collectionTitle">The Signature Collection</h2>
+          </div>
+          <p class="max-w-md text-sm font-light leading-8 text-black/50" data-i18n="collectionDescription">
+            Fluid silhouettes, precise tailoring and luminous natural fabrics, designed for an effortless modern wardrobe.
+          </p>
+        </div>
+
+        <div class="filter-bar mb-14 flex flex-col gap-5 border-y border-black/10 py-6 sm:mb-20 md:flex-row md:items-end md:justify-between">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="filter-field">
+              <span class="mb-2 block text-[10px] font-normal uppercase tracking-[0.2em] text-black/45" data-i18n="categoryFilter">Category</span>
+              <select id="category-filter" class="filter-select" aria-label="Filter by category" data-i18n-aria="categoryFilter">
+                <option value="all" data-i18n="filterAllCategories">All Categories</option>
+                <option value="dress" data-i18n="filterDresses">Dresses</option>
+                <option value="top" data-i18n="filterTops">Tops</option>
+                <option value="tailoring" data-i18n="filterTailoring">Tailoring</option>
+                <option value="set" data-i18n="filterSets">Sets</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              <span class="mb-2 block text-[10px] font-normal uppercase tracking-[0.2em] text-black/45" data-i18n="priceFilter">Price</span>
+              <select id="price-filter" class="filter-select" aria-label="Filter by price" data-i18n-aria="priceFilter">
+                <option value="all" data-i18n="filterAllPrices">All Prices</option>
+                <option value="under350" data-i18n="filterUnder350">Under $350</option>
+                <option value="350to550" data-i18n="filter350to550">$350 – $550</option>
+                <option value="over550" data-i18n="filterOver550">Over $550</option>
+              </select>
+            </label>
+          </div>
+          <p id="filter-result-count" class="text-[10px] font-light uppercase tracking-[0.18em] text-black/40" aria-live="polite"></p>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 gap-y-20 sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-3 lg:gap-x-10 lg:gap-y-24"></div>
+        <div id="product-empty-state" class="hidden border-b border-black/10 py-20 text-center">
+          <p class="text-sm font-light text-black/50" data-i18n="noFilterResults">No products match these filters.</p>
+          <button id="clear-filters" class="mt-6 text-[10px] font-normal uppercase tracking-[0.2em] underline underline-offset-4" data-i18n="clearFilters">
+            Clear Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-mist px-6 py-32 sm:py-40 lg:px-16 lg:py-48">
+      <div class="mx-auto grid max-w-[1440px] items-center gap-16 lg:grid-cols-2 lg:gap-32">
+        <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
+          <img
+            src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1200&q=85"
+            alt="Silk garments in the LUXE SILK atelier"
+            data-i18n-alt="atelierImage"
+            class="h-full w-full object-cover transition duration-1000 hover:scale-[1.02]"
+          >
+        </div>
+        <div id="about" class="max-w-xl">
+          <p class="mb-7 text-[10px] font-light uppercase tracking-[0.34em] text-black/45" data-i18n="philosophyEyebrow">Our Philosophy</p>
+          <h2 class="text-3xl font-extralight leading-tight tracking-[-0.03em] sm:text-5xl">
+            <span data-i18n="philosophyTitle">Quiet luxury,<br>made to endure.</span>
+          </h2>
+          <div class="my-10 h-px w-16 bg-black/25"></div>
+          <p class="text-sm font-light leading-8 text-black/55 sm:text-base sm:leading-9" data-i18n="philosophyParagraphOne">
+            LUXE SILK creates refined essentials from exceptional silk and premium acetate. Every piece is considered, cut and finished by skilled hands to bring ease, confidence and enduring elegance to daily life.
+          </p>
+          <p class="mt-6 text-sm font-light leading-8 text-black/55 sm:text-base sm:leading-9" data-i18n="philosophyParagraphTwo">
+            We believe true luxury is felt: in the weight of a fabric, the precision of a seam and the lasting relevance of a timeless silhouette.
+          </p>
+          <a href="#collection" class="link-arrow mt-12 inline-flex items-center gap-5 text-[11px] font-normal uppercase tracking-[0.24em]">
+            <span data-i18n="discoverCollection">Discover The Collection</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-b border-black/10 bg-white px-6 py-24 lg:px-16 lg:py-28">
+      <div class="mx-auto grid max-w-[1440px] gap-12 text-center sm:grid-cols-3">
+        <div>
+          <p class="text-[11px] font-normal uppercase tracking-[0.24em]" data-i18n="deliveryTitle">Complimentary Delivery</p>
+          <p class="mt-3 text-xs font-light text-black/50" data-i18n="deliveryDescription">On orders over $500</p>
+        </div>
+        <div class="sm:border-x sm:border-black/10">
+          <p class="text-[11px] font-normal uppercase tracking-[0.24em]" data-i18n="craftTitle">Considered Craft</p>
+          <p class="mt-3 text-xs font-light text-black/50" data-i18n="craftDescription">Made with exceptional materials</p>
+        </div>
+        <div>
+          <p class="text-[11px] font-normal uppercase tracking-[0.24em]" data-i18n="serviceTitle">Personal Service</p>
+          <p class="mt-3 text-xs font-light text-black/50" data-i18n="serviceDescription">Available Monday to Friday</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-ink px-6 py-20 text-white lg:px-16 lg:py-28">
+    <div class="mx-auto max-w-[1440px]">
+      <div class="grid gap-14 border-b border-white/15 pb-20 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <p class="text-lg font-light tracking-[0.34em]">LUXE SILK</p>
+          <p class="mt-5 max-w-xs text-xs font-light leading-6 text-white/50" data-i18n="footerDescription">
+            Timeless womenswear, crafted with intention for a life of modern elegance.
+          </p>
+        </div>
+        <div>
+          <p class="text-[10px] font-light uppercase tracking-[0.24em] text-white/45" data-i18n="clientServices">Client Services</p>
+          <div class="mt-5 flex flex-col gap-3 text-xs font-light text-white/60">
+            <a href="mailto:concierge@luxesilk.com" class="hover:text-white">concierge@luxesilk.com</a>
+            <a href="tel:+12125550148" class="hover:text-white">+1 212 555 0148</a>
+            <span data-i18n="serviceHours">Mon–Fri, 9am–6pm EST</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-[10px] font-light uppercase tracking-[0.24em] text-white/45" data-i18n="follow">Follow</p>
+          <div class="mt-5 flex flex-col gap-3 text-xs font-light text-white/60">
+            <a href="#" class="hover:text-white">Instagram</a>
+            <a href="#" class="hover:text-white">Pinterest</a>
+            <a href="#" class="hover:text-white">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-[10px] font-light uppercase tracking-[0.24em] text-white/45" data-i18n="information">Information</p>
+          <div class="mt-5 flex flex-col gap-3 text-xs font-light text-white/60">
+            <a href="#" class="hover:text-white" data-i18n="shippingReturns">Shipping & Returns</a>
+            <a href="#" class="hover:text-white" data-i18n="privacyPolicy">Privacy Policy</a>
+            <a href="#" class="hover:text-white" data-i18n="termsConditions">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6 pt-10 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-[10px] uppercase tracking-[0.14em] text-white/35" data-i18n="copyright">© 2026 LUXE SILK. All rights reserved.</p>
+        <div class="flex items-center gap-2 text-[10px] font-medium tracking-wide text-white/45" aria-label="Accepted payment methods" data-i18n-aria="paymentMethods">
+          <span class="rounded border border-white/20 px-2 py-1">VISA</span>
+          <span class="rounded border border-white/20 px-2 py-1">MC</span>
+          <span class="rounded border border-white/20 px-2 py-1">AMEX</span>
+          <span class="rounded border border-white/20 px-2 py-1">PAYPAL</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="mobile-cart-bar fixed inset-x-4 z-30 flex items-center justify-between bg-ink px-5 py-4 text-white md:hidden" data-open-cart aria-label="Open shopping bag" data-i18n-aria="openBag">
+    <span class="flex items-center gap-3">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M6 8h12l1 13H5L6 8Z"></path>
+        <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+      </svg>
+      <span class="text-[11px] font-normal uppercase tracking-[0.22em]" data-i18n="shoppingBag">Shopping Bag</span>
+    </span>
+    <span class="cart-count flex h-6 min-w-6 items-center justify-center rounded-full bg-white px-2 text-[10px] text-black">0</span>
+  </button>
+
+  <div id="product-modal" class="modal fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-product-name">
+    <button class="modal-backdrop absolute inset-0 bg-black/60" data-close-modal aria-label="Close product details" data-i18n-aria="closeProduct"></button>
+    <div class="modal-panel relative z-10 grid max-h-[92vh] w-full max-w-5xl overflow-y-auto bg-white md:grid-cols-2">
+      <button class="absolute right-5 top-5 z-20 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-xl font-light transition hover:bg-black hover:text-white" data-close-modal aria-label="Close product details" data-i18n-aria="closeProduct">×</button>
+      <div class="aspect-[4/5] bg-neutral-100 md:aspect-auto">
+        <img id="modal-product-image" src="" alt="" class="h-full w-full object-cover">
+      </div>
+      <div class="flex flex-col justify-center p-7 sm:p-12">
+        <p id="modal-product-category" class="text-[10px] font-light uppercase tracking-[0.28em] text-black/45"></p>
+        <h3 id="modal-product-name" class="mt-5 text-3xl font-extralight tracking-[-0.03em]"></h3>
+        <p id="modal-product-price" class="mt-4 text-sm"></p>
+        <div class="my-7 h-px bg-black/10"></div>
+        <p id="modal-product-description" class="text-sm font-light leading-7 text-black/60"></p>
+        <dl class="mt-7 grid grid-cols-[90px_1fr] gap-y-4 text-xs">
+          <dt class="uppercase tracking-[0.12em] text-black/45" data-i18n="material">Material</dt>
+          <dd id="modal-product-material"></dd>
+          <dt class="uppercase tracking-[0.12em] text-black/45" data-i18n="sizes">Sizes</dt>
+          <dd id="modal-product-sizes"></dd>
+        </dl>
+        <button id="modal-add-cart" class="mt-10 w-full border border-black bg-black px-6 py-4 text-[11px] font-normal uppercase tracking-[0.24em] text-white transition hover:bg-white hover:text-black">
+          <span data-i18n="addToBag">Add To Bag</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-drawer" class="drawer fixed inset-0 z-50" aria-hidden="true">
+    <button class="drawer-backdrop absolute inset-0 bg-black/55" data-close-cart aria-label="Close shopping bag" data-i18n-aria="closeBag"></button>
+    <aside class="drawer-panel absolute right-0 top-0 flex h-full w-full max-w-md flex-col bg-white" aria-label="Shopping bag" data-i18n-aria="shoppingBag">
+      <div class="flex h-20 items-center justify-between border-b border-black/10 px-6">
+        <h2 class="text-sm font-medium uppercase tracking-[0.2em]"><span data-i18n="yourBag">Your Bag</span> <span id="cart-title-count" class="text-black/40">(0)</span></h2>
+        <button class="text-2xl font-light" data-close-cart aria-label="Close shopping bag" data-i18n-aria="closeBag">×</button>
+      </div>
+      <div id="cart-items" class="flex-1 overflow-y-auto px-6"></div>
+      <div class="border-t border-black/10 px-6 py-6">
+        <div class="mb-5 flex items-center justify-between">
+          <span class="text-xs uppercase tracking-[0.15em]" data-i18n="subtotal">Subtotal</span>
+          <span id="cart-total" class="text-sm font-medium">$0.00</span>
+        </div>
+        <p class="mb-5 text-[10px] font-light text-black/45" data-i18n="checkoutNote">Shipping and taxes calculated at checkout.</p>
+        <button id="checkout-button" class="w-full border border-black bg-black px-6 py-4 text-[11px] font-normal uppercase tracking-[0.24em] text-white transition hover:bg-white hover:text-black">
+          <span data-i18n="checkout">Proceed To Checkout</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-10 bg-black px-5 py-3 text-xs tracking-wide text-white opacity-0 shadow-xl transition-all duration-300" role="status">
+    Added to your bag
+  </div>
+</body>
+</html>

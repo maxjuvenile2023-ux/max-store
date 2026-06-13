@@ -1,0 +1,31 @@
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器和开发工具
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+
+# 本地依赖、缓存和构建输出
+node_modules/
+.cache/
+dist/
+build/
+
+# Netlify 本地状态
+.netlify/
+
+# 环境变量、证书和密钥
+.env
+.env.*
+*.pem
+*.key
+*.crt
